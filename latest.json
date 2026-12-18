@@ -1,0 +1,8 @@
+{
+  "versionCode": 28,
+  "versionName": "1.7.1",
+  "size": 19036439,
+  "sha256": "7bc451b6ed7153e1b41192085d9115249ca3865484979f7ece2144ced008f647",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/28/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "Settings now have a shape preview, clearer groups, icons, and search.\n\nIsland corner choices clip the actual surface, removing the mismatched grey corner layers.\n\nThe collapsed player shows available media artwork, including Spotify session and notification thumbnails. The media panel and three distinct waveform shades follow the artwork, with a dark fade at the bottom.\n\nThe slider interpolates playback smoothly, handles seeking and cancellation, and supports keyboard/accessibility input. Transport controls adapt to compact panel heights without clipped discs.\n\nThe ARM64 APK stays below 20 MB. Existing settings, enrolled voice profiles, and update support are retained.\n"
+}
