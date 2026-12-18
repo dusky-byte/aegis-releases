@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.8.5",
-  "size": 19069208,
-  "sha256": "33484abe21373676b6f5c045052f372c4d99d75cac9c21450909a774f0866def",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/37/Aegis-Island-arm64-v8a.apk",
-  "releaseNotes": "The Island reveal now starts at the camera cutout even with a custom pill position. The droplet stretches away from the notch, dips, and settles into the saved pill shape with a continuous handoff to the live overlay.\n\nThe expanded Island has a compact 320 \u00d7 128 dp default. The four size settings use the same bounds in Settings and in the floating windows, with a live preview and Reset for each dimension. The gear opens the full Aegis Settings screen.\n\nPlay and pause now exchange places with a slide, scale, and fade inside the same button. Rapid taps continue from the current animation, and the icon changes immediately when Android animations are disabled.\n\nExpanding the Island now opens a floating overlay over the current app. The gear opens Settings in the full Aegis app. The media card also offers Settings and Collapse alongside its playback controls.\n\nThe expanded media panel now reserves room for playback controls at every Island height. Album art and the seek bar scale to fit, and the artwork background fills the panel.\n\nLive activities include a timer and focus session, grouped notifications and per-app rules, quiet hours, charging milestones, calendar countdowns, and compatible navigation, delivery and transfer cards.\n\nMedia profiles offer track controls for music or timed skips for podcasts and video when supported. Settings includes an extra notch gesture and a preview studio. Calendar cards use calendar access, and third-party activity cards use data shared through notification access.\n"
+  "versionCode": 38,
+  "versionName": "1.9.0",
+  "size": 19089689,
+  "sha256": "40d71c49ac5c6e6022873ce196e973c33c5b0bf6b56f19024a8450c391274589",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/38/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "Save named appearance presets with separate collapsed and expanded wallpapers. Tune droplet speed and bounce and replay the animation in Preview studio.\n\nChoose apps that hide the Island while in use, calibrate the touch zone below the notch, and tap media artwork to open its player.\n\nSet the order for the single activity pill. Enable Recent alerts to keep dismissed notifications for a short time and use the notification actions supplied by the source app.\n"
 }
