@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.7.1",
+  "versionCode": 29,
+  "versionName": "1.7.2",
   "size": 19036439,
-  "sha256": "7bc451b6ed7153e1b41192085d9115249ca3865484979f7ece2144ced008f647",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/28/Aegis-Island-arm64-v8a.apk",
-  "releaseNotes": "Settings now have a shape preview, clearer groups, icons, and search.\n\nIsland corner choices clip the actual surface, removing the mismatched grey corner layers.\n\nThe collapsed player shows available media artwork, including Spotify session and notification thumbnails. The media panel and three distinct waveform shades follow the artwork, with a dark fade at the bottom.\n\nThe slider interpolates playback smoothly, handles seeking and cancellation, and supports keyboard/accessibility input. Transport controls adapt to compact panel heights without clipped discs.\n\nThe ARM64 APK stays below 20 MB. Existing settings, enrolled voice profiles, and update support are retained.\n"
+  "sha256": "96d5739fd7737a440de2aac48e1ded5aed73bd3f1d37307caee4cff506dadcb7",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/29/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "A launch update card slides in when a newer version is available, with a custom download action and a quiet Maybe later option. The software update page has a refreshed download button.\n\nThe collapsed Island sits 3 dp below the camera cutout. Opening it with the camera gesture reveals the collapsed pill for five seconds; it expands only after the user interacts. The media card fills the expanded Island edges.\n\nSettings now have a shape preview, clearer groups, icons, and search.\n\nIsland corner choices clip the actual surface, removing the mismatched grey corner layers.\n\nThe collapsed player shows available media artwork, including Spotify session and notification thumbnails. The media panel and three distinct waveform shades follow the artwork, with a dark fade at the bottom.\n\nThe slider interpolates playback smoothly, handles seeking and cancellation, and supports keyboard/accessibility input. Transport controls adapt to compact panel heights without clipped discs.\n\nThe ARM64 APK stays below 20 MB. Existing settings, enrolled voice profiles, and update support are retained.\n"
 }
