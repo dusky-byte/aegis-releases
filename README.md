@@ -1,8 +1,8 @@
 # Aegis Island
 
-Latest: **1.7.4** · ARM64 Android · 19.04 MB
+Latest: **1.8.1** · ARM64 Android · 19.07 MB
 
-[Download the signed APK](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/31/Aegis-Island-arm64-v8a.apk)
+[Download the signed APK](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/33/Aegis-Island-arm64-v8a.apk)
 
 Install this version once to enable future in-app updates. In Aegis, open Settings → Software update.
 Voice verification downloads its 26.6 MB model once, then works offline.
@@ -12,21 +12,9 @@ Updates are built automatically by GitHub Actions and signed with the same key a
 
 ## What changed
 
-Capsule expansion now returns to island-only mode when the overlay activity is reused. The media player fills the expanded deck with larger controls and artwork.
+The expanded media panel now reserves room for playback controls at every Island height. Album art and the seek bar scale to fit, and the artwork background fills the panel.
 
-Full-screen Island app, independent collapsed and expanded wallpapers, corrected close and expansion behavior, and a restored notch droplet animation.
+Live activities include a timer and focus session, grouped notifications and per-app rules, quiet hours, charging milestones, calendar countdowns, and compatible navigation, delivery and transfer cards.
 
-A launch update card slides in when a newer version is available, with a custom download action and a quiet Maybe later option. The software update page has a refreshed download button.
-
-The collapsed Island sits 3 dp below the camera cutout. Opening it with the camera gesture reveals the collapsed pill for five seconds; it expands only after the user interacts. The media card fills the expanded Island edges.
-
-Settings now have a shape preview, clearer groups, icons, and search.
-
-Island corner choices clip the actual surface, removing the mismatched grey corner layers.
-
-The collapsed player shows available media artwork, including Spotify session and notification thumbnails. The media panel and three distinct waveform shades follow the artwork, with a dark fade at the bottom.
-
-The slider interpolates playback smoothly, handles seeking and cancellation, and supports keyboard/accessibility input. Transport controls adapt to compact panel heights without clipped discs.
-
-The ARM64 APK stays below 20 MB. Existing settings, enrolled voice profiles, and update support are retained.
+Media profiles offer track controls for music or timed skips for podcasts and video when supported. Settings includes an extra notch gesture and a preview studio. Calendar cards use calendar access, and third-party activity cards use data shared through notification access.
 
