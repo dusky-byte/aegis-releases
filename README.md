@@ -1,8 +1,8 @@
 # Aegis Island
 
-Latest: **1.7.3** · ARM64 Android · 19.04 MB
+Latest: **1.7.4** · ARM64 Android · 19.04 MB
 
-[Download the signed APK](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/30/Aegis-Island-arm64-v8a.apk)
+[Download the signed APK](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/31/Aegis-Island-arm64-v8a.apk)
 
 Install this version once to enable future in-app updates. In Aegis, open Settings → Software update.
 Voice verification downloads its 26.6 MB model once, then works offline.
@@ -11,6 +11,8 @@ This repository contains signed downloads, update metadata, and release notes. A
 Updates are built automatically by GitHub Actions and signed with the same key as existing Aegis installations.
 
 ## What changed
+
+Capsule expansion now returns to island-only mode when the overlay activity is reused. The media player fills the expanded deck with larger controls and artwork.
 
 Full-screen Island app, independent collapsed and expanded wallpapers, corrected close and expansion behavior, and a restored notch droplet animation.
 
