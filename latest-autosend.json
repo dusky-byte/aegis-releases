@@ -1,0 +1,8 @@
+{
+  "versionCode": 40,
+  "versionName": "1.9.2",
+  "size": 19102046,
+  "sha256": "10be1082ce941b11a046d1f1484d06721a01a883dc654ec3657403a7e6a1b7f6",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/40/Aegis-Island-AutoSend-arm64-v8a.apk",
+  "releaseNotes": "Software updates now appear in Aegis Island and Biscuit. Review the installed build, download size and release notes, or choose Maybe later to snooze that version. Standard and AutoSend keep their respective editions when updating from this build.\n\nSay \u201cHey Biscuit\u201d or \u201cHey Friday\u201d, then give your command when listening starts. Wake setup can download Offline English and continue after voice enrollment. Reply voices now use the engine\u2019s natural pitch and pace, and longer replies continue past the first speech segment. With a Groq key, you can also preview and save an online English voice. Both launchers use the same speech recognition setting.\n\nIsland now sends proposals to Biscuit for review. Ordinary chat avoids unnecessary calendar lookups, and automatic briefings can no longer change saved memory."
+}

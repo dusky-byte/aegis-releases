@@ -1,20 +1,14 @@
-# Aegis Island
+# Aegis Island 1.9.2
 
-Latest: **1.9.0** · ARM64 Android · 19.09 MB
+[Download Aegis Island](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/40/Aegis-Island-arm64-v8a.apk) · [Download the AutoSend edition](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/40/Aegis-Island-AutoSend-arm64-v8a.apk)
 
-[Download the signed APK](https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/38/Aegis-Island-arm64-v8a.apk)
+Both downloads are for ARM64 Android phones. The AutoSend edition includes the optional WhatsApp accessibility service.
+After installation, open Settings → Software update to check for later releases.
 
-Install this version once to enable future in-app updates. In Aegis, open Settings → Software update.
-Voice verification downloads its 26.6 MB model once, then works offline.
+## Release notes
 
-This repository contains signed downloads, update metadata, and release notes. Application source stays private.
-Updates are built automatically by GitHub Actions and signed with the same key as existing Aegis installations.
+Software updates now appear in Aegis Island and Biscuit. Review the installed build, download size and release notes, or choose Maybe later to snooze that version. Standard and AutoSend keep their respective editions when updating from this build.
 
-## What changed
+Say “Hey Biscuit” or “Hey Friday”, then give your command when listening starts. Wake setup can download Offline English and continue after voice enrollment. Reply voices now use the engine’s natural pitch and pace, and longer replies continue past the first speech segment. With a Groq key, you can also preview and save an online English voice. Both launchers use the same speech recognition setting.
 
-Save named appearance presets with separate collapsed and expanded wallpapers. Tune droplet speed and bounce and replay the animation in Preview studio.
-
-Choose apps that hide the Island while in use, calibrate the touch zone below the notch, and tap media artwork to open its player.
-
-Set the order for the single activity pill. Enable Recent alerts to keep dismissed notifications for a short time and use the notification actions supplied by the source app.
-
+Island now sends proposals to Biscuit for review. Ordinary chat avoids unnecessary calendar lookups, and automatic briefings can no longer change saved memory.

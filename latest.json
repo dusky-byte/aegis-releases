@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.9.0",
-  "size": 19089689,
-  "sha256": "40d71c49ac5c6e6022873ce196e973c33c5b0bf6b56f19024a8450c391274589",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/38/Aegis-Island-arm64-v8a.apk",
-  "releaseNotes": "Save named appearance presets with separate collapsed and expanded wallpapers. Tune droplet speed and bounce and replay the animation in Preview studio.\n\nChoose apps that hide the Island while in use, calibrate the touch zone below the notch, and tap media artwork to open its player.\n\nSet the order for the single activity pill. Enable Recent alerts to keep dismissed notifications for a short time and use the notification actions supplied by the source app.\n"
+  "versionCode": 40,
+  "versionName": "1.9.2",
+  "size": 19097881,
+  "sha256": "aa5f22eb85d2421ff4d388b9c47b44ff45d42e4fc468dffd974a76d638486475",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/40/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "Software updates now appear in Aegis Island and Biscuit. Review the installed build, download size and release notes, or choose Maybe later to snooze that version. Standard and AutoSend keep their respective editions when updating from this build.\n\nSay \u201cHey Biscuit\u201d or \u201cHey Friday\u201d, then give your command when listening starts. Wake setup can download Offline English and continue after voice enrollment. Reply voices now use the engine\u2019s natural pitch and pace, and longer replies continue past the first speech segment. With a Groq key, you can also preview and save an online English voice. Both launchers use the same speech recognition setting.\n\nIsland now sends proposals to Biscuit for review. Ordinary chat avoids unnecessary calendar lookups, and automatic briefings can no longer change saved memory."
 }
