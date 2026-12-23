@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.9.2",
-  "size": 19102046,
-  "sha256": "10be1082ce941b11a046d1f1484d06721a01a883dc654ec3657403a7e6a1b7f6",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/40/Aegis-Island-AutoSend-arm64-v8a.apk",
-  "releaseNotes": "Software updates now appear in Aegis Island and Biscuit. Review the installed build, download size and release notes, or choose Maybe later to snooze that version. Standard and AutoSend keep their respective editions when updating from this build.\n\nSay \u201cHey Biscuit\u201d or \u201cHey Friday\u201d, then give your command when listening starts. Wake setup can download Offline English and continue after voice enrollment. Reply voices now use the engine\u2019s natural pitch and pace, and longer replies continue past the first speech segment. With a Groq key, you can also preview and save an online English voice. Both launchers use the same speech recognition setting.\n\nIsland now sends proposals to Biscuit for review. Ordinary chat avoids unnecessary calendar lookups, and automatic briefings can no longer change saved memory."
+  "versionCode": 43,
+  "versionName": "1.9.5",
+  "size": 19110238,
+  "sha256": "11f57115768b23f5fcdf5b36e9666b6d2c3af3794518f12cae402a4fffa6c5a9",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/43/Aegis-Island-AutoSend-arm64-v8a.apk",
+  "releaseNotes": "The expanded Island shows a grainy magenta, blue and yellow wave while it listens for a command after Hey Biscuit or Hey Friday. The wave moves with microphone loudness and disappears when listening ends. The previous Island card returns if the Island was already expanded.\n\nOn/off settings now use switches in Island and Biscuit. This includes wake listening, spoken replies, live cards, and Biscuit notifications. Android permissions still apply.\n\nAfter a verified wake phrase, say one command such as \u201cCall Maya\u201d or \u201cOpen Calculator.\u201d A uniquely matched contact can be called with the phone permissions granted. Ambiguous contacts and missing permissions still need review."
 }
