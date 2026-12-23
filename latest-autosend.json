@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.9.6",
-  "size": 19114335,
-  "sha256": "db421c51b370c43556e4e2d385f1dd16f30cfb49dc51ef1a95e3a4e7ba83769a",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/44/Aegis-Island-AutoSend-arm64-v8a.apk",
-  "releaseNotes": "Aegis Island has a new plum and rose palette. Notification cards are taller and farther apart, with a softer fade deeper in the stack. The overview and the full Notifications page fade cards at the edges as you scroll.\n\nSettings search is taller, has an animated focus outline and includes a clear button.\n\nTurn on Hey Biscuit and record the wake phrase three times to set up your wake voice. Wake detection adapts to background sound and checks your voice from those phrase samples. After the wake phrase, say one command such as \u201cCall Maya\u201d or \u201cOpen Calculator.\u201d"
+  "versionCode": 46,
+  "versionName": "1.9.8",
+  "size": 19114337,
+  "sha256": "c27c25ce777c202a88832e6f8e6deb332d0ec6f0c04669036f72d67f554a7b66",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/46/Aegis-Island-AutoSend-arm64-v8a.apk",
+  "releaseNotes": "Voice setup now checks all three samples before leaving the recording screen. If they don\u2019t match closely enough, setup keeps the closest two so you can record one more. If saving fails, tap Retry save to use the samples you already recorded.\n\nHey Biscuit setup allows more time for the phone to check each recording with the offline speech model."
 }
