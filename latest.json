@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.9.5",
-  "size": 19106074,
-  "sha256": "7c1b61520947ac2952be082ed6ecfeccfecad02fb3c4402996c1808ad604db36",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/43/Aegis-Island-arm64-v8a.apk",
-  "releaseNotes": "The expanded Island shows a grainy magenta, blue and yellow wave while it listens for a command after Hey Biscuit or Hey Friday. The wave moves with microphone loudness and disappears when listening ends. The previous Island card returns if the Island was already expanded.\n\nOn/off settings now use switches in Island and Biscuit. This includes wake listening, spoken replies, live cards, and Biscuit notifications. Android permissions still apply.\n\nAfter a verified wake phrase, say one command such as \u201cCall Maya\u201d or \u201cOpen Calculator.\u201d A uniquely matched contact can be called with the phone permissions granted. Ambiguous contacts and missing permissions still need review."
+  "versionCode": 44,
+  "versionName": "1.9.6",
+  "size": 19110167,
+  "sha256": "3dbfc470baa97c0c01a37e6bcf06ea2a992a5ff1a3b751f4f6c7d9c5f51b2a56",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/44/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "Aegis Island has a new plum and rose palette. Notification cards are taller and farther apart, with a softer fade deeper in the stack. The overview and the full Notifications page fade cards at the edges as you scroll.\n\nSettings search is taller, has an animated focus outline and includes a clear button.\n\nTurn on Hey Biscuit and record the wake phrase three times to set up your wake voice. Wake detection adapts to background sound and checks your voice from those phrase samples. After the wake phrase, say one command such as \u201cCall Maya\u201d or \u201cOpen Calculator.\u201d"
 }
