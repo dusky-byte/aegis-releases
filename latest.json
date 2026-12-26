@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "1.9.8",
-  "size": 19110167,
-  "sha256": "fdec1afa978b869525832948b96f7e8b7246eb789153bbb6e2b2e7babda8c2ee",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/46/Aegis-Island-arm64-v8a.apk",
-  "releaseNotes": "Voice setup now checks all three samples before leaving the recording screen. If they don\u2019t match closely enough, setup keeps the closest two so you can record one more. If saving fails, tap Retry save to use the samples you already recorded.\n\nHey Biscuit setup allows more time for the phone to check each recording with the offline speech model."
+  "versionCode": 49,
+  "versionName": "1.9.11",
+  "size": 19278876,
+  "sha256": "b3184b7d51c0cad642a5de212f7c0764a375c0a4e658d6dc29fe4a3707e72369",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/49/Aegis-Island-arm64-v8a.apk",
+  "releaseNotes": "The call Island has a new compact pill and expanded call card. The media pill shows the player app and switches to three dots on pause. Charging and clipboard events get their own feedback.\n\nVoice setup now collects both tones before checking your profile. Record three short samples in your everyday tone, then three in a second tone you use. Each set is checked separately, and either enrolled tone can pass voice verification. If a recording needs replacing, you can retake just that recording."
 }
