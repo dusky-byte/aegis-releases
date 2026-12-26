@@ -1,0 +1,2 @@
+- Compressed the ARM64 APK without removing the voice or offline AI engines. The app unpacks the bundled native runtimes into private storage when first used.
+- Re-encoded the listening and blink animations at smaller sizes and added a 10 MB ARM64 APK size check.

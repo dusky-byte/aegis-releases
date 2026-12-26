@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.9.12",
-  "size": 19287140,
-  "sha256": "10eb1b7212acb68d64a295a7f6de6094cacbcd35d0442f7a56422dcffa935cb9",
-  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/50/Aegis-Island-AutoSend-arm64-v8a.apk",
-  "releaseNotes": "The collapsed call Island follows your regular pill size. The media pill keeps the player app icon and animates its waves into three dots on pause. Per-app notification settings now have search and inline controls for style, duration, and quiet hours."
+  "versionCode": 52,
+  "versionName": "1.9.14",
+  "size": 9915704,
+  "sha256": "1c79e388a20ee645f07a6f54da5363e7511e01decb0b03973552f9f1256fb97e",
+  "url": "https://raw.githubusercontent.com/dusky-byte/aegis-releases/main/releases/52/Aegis-Island-AutoSend-arm64-v8a.apk",
+  "releaseNotes": "- Compressed the ARM64 APK without removing the voice or offline AI engines. The app unpacks the bundled native runtimes into private storage when first used.\n- Re-encoded the listening and blink animations at smaller sizes and added a 10 MB ARM64 APK size check."
 }
