@@ -1,0 +1,1 @@
+The collapsed call Island follows your regular pill size. The media pill keeps the player app icon and animates its waves into three dots on pause. Per-app notification settings now have search and inline controls for style, duration, and quiet hours.
